@@ -102,13 +102,13 @@ init {
     globals.counter = 0;
 }
 globals.counter = globals.counter + 1;
-setVirtualInput("counter_id", globals.counter);
+setVirtualItem("counter_id", globals.counter);
 ```
 
 Then we put the following code into the _scripting end block_ of the follow-up questionnaire.
 
 ```
-setVirtualInput("counter_id", globals.counter);
+setVirtualItem("counter_id", globals.counter);
 ```
 
 Each time the first questionnaire is filled out, the counter is changed and the value saved. Then, if the follow-up questionnaire is filled out, the same value is also saved to that questionnaire, allowing to match up the corresponding lines across the datesets.
